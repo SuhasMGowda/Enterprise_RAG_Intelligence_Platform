@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic-settings
+sqlalchemy
+aiosqlite
+httpx
+pytest
+pypdf
+reportlab
+openai

@@ -1,0 +1,18 @@
+[
+  {
+    "actor": "contractor-184",
+    "delay_hours": 31,
+    "event": "access.revocation.delayed",
+    "severity": "high",
+    "system": "analytics-warehouse",
+    "timestamp": "2026-03-22T14:03:12Z"
+  },
+  {
+    "actor": "contractor-191",
+    "delay_hours": 18,
+    "event": "access.revocation.delayed",
+    "severity": "medium",
+    "system": "support-console",
+    "timestamp": "2026-03-24T16:42:08Z"
+  }
+]

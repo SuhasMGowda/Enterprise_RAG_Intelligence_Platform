@@ -1,0 +1,135 @@
+{
+  "sources": [
+    {
+      "allowed_roles": [
+        "employee",
+        "hr",
+        "executive",
+        "auditor"
+      ],
+      "department": "hr",
+      "path": "hr/hr_leave_policy.pdf",
+      "scenario": "policy lookup",
+      "sensitivity": "internal",
+      "source_id": "hr_leave_policy",
+      "source_type": "pdf",
+      "title": "HR Leave Policy 2026"
+    },
+    {
+      "allowed_roles": [
+        "security_admin",
+        "engineering_lead",
+        "executive",
+        "auditor"
+      ],
+      "department": "security",
+      "path": "security/auth_failure_runbook.pdf",
+      "scenario": "security incident analysis",
+      "sensitivity": "restricted",
+      "source_id": "security_auth_runbook",
+      "source_type": "pdf",
+      "title": "Authentication Failure Investigation Runbook"
+    },
+    {
+      "allowed_roles": [
+        "executive",
+        "auditor"
+      ],
+      "department": "compliance",
+      "path": "compliance/q1_compliance_report.pdf",
+      "scenario": "cross-source reasoning",
+      "sensitivity": "confidential",
+      "source_id": "compliance_q1_report",
+      "source_type": "pdf",
+      "title": "Q1 Compliance Incident Review"
+    },
+    {
+      "allowed_roles": [
+        "engineering_lead",
+        "security_admin",
+        "executive",
+        "auditor"
+      ],
+      "department": "engineering",
+      "path": "engineering/deployment_notes.md",
+      "scenario": "cross-source reasoning",
+      "sensitivity": "confidential",
+      "source_id": "engineering_deploy_notes",
+      "source_type": "markdown",
+      "title": "March 17 Identity Platform Deployment"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "engineering_lead",
+        "security_admin",
+        "executive",
+        "auditor"
+      ],
+      "department": "operations",
+      "path": "operations/service_metrics.md",
+      "scenario": "cross-source reasoning",
+      "sensitivity": "internal",
+      "source_id": "operations_service_metrics",
+      "source_type": "markdown",
+      "title": "Operations Metrics Summary"
+    },
+    {
+      "allowed_roles": [
+        "finance_manager",
+        "executive",
+        "auditor"
+      ],
+      "department": "finance",
+      "path": "finance/salary_bands.csv",
+      "scenario": "salary restriction",
+      "sensitivity": "restricted",
+      "source_id": "finance_salary_bands",
+      "source_type": "csv",
+      "title": "Salary Bands and Growth"
+    },
+    {
+      "allowed_roles": [
+        "finance_manager",
+        "executive",
+        "auditor"
+      ],
+      "department": "finance",
+      "path": "finance/revenue_summary.csv",
+      "scenario": "finance trend analysis",
+      "sensitivity": "confidential",
+      "source_id": "finance_revenue_summary",
+      "source_type": "csv",
+      "title": "Revenue Summary"
+    },
+    {
+      "allowed_roles": [
+        "security_admin",
+        "engineering_lead",
+        "executive",
+        "auditor"
+      ],
+      "department": "security",
+      "path": "logs/auth_events.json",
+      "scenario": "security incident analysis",
+      "sensitivity": "restricted",
+      "source_id": "logs_auth_events",
+      "source_type": "json",
+      "title": "Identity API Authentication Events"
+    },
+    {
+      "allowed_roles": [
+        "auditor",
+        "security_admin",
+        "executive"
+      ],
+      "department": "audit",
+      "path": "audit/access_events.json",
+      "scenario": "denied access and compliance reasoning",
+      "sensitivity": "confidential",
+      "source_id": "audit_access_events",
+      "source_type": "json",
+      "title": "Privileged Access Audit Events"
+    }
+  ]
+}

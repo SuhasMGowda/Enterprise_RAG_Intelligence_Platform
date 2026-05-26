@@ -1,0 +1,26 @@
+[
+  {
+    "deployment_id": "DEP-2026-03-17",
+    "event": "auth.failure",
+    "reason": "expired_service_token",
+    "service": "identity-api",
+    "source_ip": "10.42.8.19",
+    "timestamp": "2026-03-17T09:16:04Z"
+  },
+  {
+    "deployment_id": "DEP-2026-03-17",
+    "event": "auth.failure",
+    "reason": "cache_key_miss",
+    "service": "identity-api",
+    "source_ip": "10.42.8.19",
+    "timestamp": "2026-03-17T09:18:31Z"
+  },
+  {
+    "deployment_id": "DEP-2026-03-17",
+    "event": "auth.success",
+    "reason": "cache_keys_rotated",
+    "service": "identity-api",
+    "source_ip": "10.42.8.19",
+    "timestamp": "2026-03-17T10:07:45Z"
+  }
+]

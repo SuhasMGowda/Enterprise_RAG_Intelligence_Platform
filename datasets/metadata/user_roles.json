@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "department": "operations",
+      "role": "employee",
+      "username": "alice"
+    },
+    {
+      "department": "hr",
+      "role": "hr",
+      "username": "hannah"
+    },
+    {
+      "department": "finance",
+      "role": "finance_manager",
+      "username": "frank"
+    },
+    {
+      "department": "security",
+      "role": "security_admin",
+      "username": "sam"
+    },
+    {
+      "department": "engineering",
+      "role": "engineering_lead",
+      "username": "erin"
+    },
+    {
+      "department": "executive",
+      "role": "executive",
+      "username": "eva"
+    },
+    {
+      "department": "audit",
+      "role": "auditor",
+      "username": "adam"
+    }
+  ]
+}
